@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Política de Privacidade - Pomodoro By Luiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1 {
+      color: #b22222;
+    }
+    .lang-section {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Português -->
+  <section id="pt" class="lang-section">
+    <h1>Política de Privacidade - Pomodoro By Luiz</h1>
+    <p><strong>Última atualização:</strong> Agosto de 2025</p>
+
+    <p>A extensão <strong>Pomodoro By Luiz</strong> respeita sua privacidade. Esta extensão foi desenvolvida com o objetivo de auxiliar na produtividade pessoal sem comprometer a segurança e a privacidade dos usuários.</p>
+
+    <h2>Coleta de Dados</h2>
+    <p>Esta extensão <strong>não coleta, armazena ou transmite</strong> quaisquer dados pessoais ou informações de uso para servidores externos.</p>
+
+    <h2>Permissões utilizadas</h2>
+    <ul>
+      <li><strong>storage:</strong> usada apenas para salvar configurações e o progresso do teste gratuitamente no navegador do próprio usuário.</li>
+      <li><strong>notifications:</strong> usada para enviar notificações de dicas ao final de cada ciclo Pomodoro.</li>
+      <li><strong>identity:</strong> usada apenas para autenticar o usuário via conta Google com o propósito de verificação de licença da extensão (Google Web Store).</li>
+    </ul>
+
+    <h2>Uso Local</h2>
+    <p>Todas as informações e configurações são mantidas localmente no navegador do usuário e não são compartilhadas.</p>
+
+    <h2>Contato</h2>
+    <p>Em caso de dúvidas, sugestões ou solicitações, entre em contato com o desenvolvedor através do e-mail: <strong>developermaster2335@gmail.com</strong></p>
+
+    <p>Ao utilizar esta extensão, você concorda com os termos desta Política de Privacidade.</p>
+  </section>
+
+  <!-- English -->
+  <section id="en" class="lang-section">
+    <h1>Privacy Policy - Pomodoro By Luiz</h1>
+    <p><strong>Last update:</strong> August 2025</p>
+
+    <p>The <strong>Pomodoro By Luiz</strong> extension respects your privacy. This extension was developed to help personal productivity without compromising user security and privacy.</p>
+
+    <h2>Data Collection</h2>
+    <p>This extension <strong>does not collect, store, or transmit</strong> any personal data or usage information to external servers.</p>
+
+    <h2>Permissions Used</h2>
+    <ul>
+      <li><strong>storage:</strong> used only to save settings and free trial progress locally in the user's browser.</li>
+      <li><strong>notifications:</strong> used to send tip notifications at the end of each Pomodoro cycle.</li>
+      <li><strong>identity:</strong> used only to authenticate the user via Google account for license verification purposes in the Google Web Store.</li>
+    </ul>
+
+    <h2>Local Use</h2>
+    <p>All information and settings are kept locally in the user's browser and are not shared.</p>
+
+    <h2>Contact</h2>
+    <p>If you have any questions, suggestions, or requests, please contact the developer at: <strong>developermaster2335@gmail.com</strong></p>
+
+    <p>By using this extension, you agree to the terms of this Privacy Policy.</p>
+  </section>
+
+  <!-- Español -->
+  <section id="es" class="lang-section">
+    <h1>Política de Privacidad - Pomodoro By Luiz</h1>
+    <p><strong>Última actualización:</strong> Agosto de 2025</p>
+
+    <p>La extensión <strong>Pomodoro By Luiz</strong> respeta su privacidad. Esta extensión fue desarrollada para ayudar en la productividad personal sin comprometer la seguridad y privacidad del usuario.</p>
+
+    <h2>Recopilación de Datos</h2>
+    <p>Esta extensión <strong>no recopila, almacena ni transmite</strong> ningún dato personal o información de uso a servidores externos.</p>
+
+    <h2>Permisos Utilizados</h2>
+    <ul>
+      <li><strong>storage:</strong> se usa solo para guardar configuraciones y el progreso de la prueba gratuita localmente en el navegador del usuario.</li>
+      <li><strong>notifications:</strong> se usa para enviar notificaciones con consejos al final de cada ciclo Pomodoro.</li>
+      <li><strong>identity:</strong> se usa solo para autenticar al usuario mediante cuenta Google para fines de verificación de licencia en Google Web Store.</li>
+    </ul>
+
+    <h2>Uso Local</h2>
+    <p>Toda la información y configuraciones se mantienen localmente en el navegador del usuario y no se comparten.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tiene alguna pregunta, sugerencia o solicitud, por favor contacte al desarrollador en: <strong>developermaster2335@gmail.com</strong></p>
+
+    <p>Al usar esta extensión, usted acepta los términos de esta Política de Privacidad.</p>
+  </section>
+
+  <script>
+    (function() {
+      const userLang = navigator.language || navigator.userLanguage;
+      const langCode = userLang.substring(0, 2).toLowerCase();
+      const supportedLangs = ['pt', 'en', 'es'];
+      const langToShow = supportedLangs.includes(langCode) ? langCode : 'pt';
+
+      document.querySelectorAll('.lang-section').forEach(section => {
+        section.style.display = (section.id === langToShow) ? 'block' : 'none';
+      });
+
+      document.documentElement.lang = langToShow;
+    })();
+  </script>
+</body>
+</html>
